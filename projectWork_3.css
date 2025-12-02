@@ -1,0 +1,255 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+main {
+  width: 100%;
+  height: 100vh;
+}
+#top {
+  /* background-color: blue; */
+  background-image: url(https://t4.ftcdn.net/jpg/01/19/33/13/360_F_119331313_B06lQpzD0KUfD6txpOQccgWQJeqrWLdY.jpg);
+  z-index: 10;
+  height: 10%;
+  width: 100%;
+}
+#top-overlay{
+  background-color: rgba(13, 52, 13, 0.94);
+  height: 100%;
+  width: 100%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.heading{
+  /* background-color: #170a0a; */
+  width: fit-content;
+  color: rgb(178, 229, 147);
+  font-size: 4em;
+  text-transform: capitalize;
+  z-index: 12;
+}
+#bottom {
+  width: 100%;
+  height: 90%;
+  display: grid;
+  /* padding: 1% 2%; */
+  grid-template-columns: 30% 70%;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 0;
+}
+#part-1 {
+  /* background-color: red; */
+  height: 100%;
+  width: 100%;
+  grid-row: 1/3;
+  background-image: url(https://images.unsplash.com/photo-1512719994953-eabf50895df7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=729);
+ background-position: bottom;
+ background-size: cover;
+ background-repeat: no-repeat;
+}
+.overlay{
+    background-color: rgba(0, 0, 0, 0.558);
+    height: 100%;
+    width: 100%;
+ position: relative;
+}
+#text-div{
+    color: rgba(255, 255, 255, 0.734);
+    bottom: 15%;
+    /* background-color: red; */
+    padding: 0% 3%;
+    width: 90%;
+    height: 40%;
+    position: absolute;
+    bottom: 8%;
+}
+#text-div .text-1 ,.text-2{
+    font-size: 8em;
+    font-weight: 700;
+    text-transform: capitalize;
+    line-height: 100px;
+}
+#text-div .text-3{
+    font-size: 1.3em;
+    padding-top: 3%;
+}
+#part-2 {
+  background-color: rgb(0, 255, 153);
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+#subpart-1{
+  /* background-color: purple; */
+  background-image: url(https://media.istockphoto.com/id/505583215/photo/cricket-batsman.jpg?s=612x612&w=0&k=20&c=1wHYrD4fY_4uBM8hQ-WpFcVeVsCZh0kRrw9w4YkcVLc=);
+  background-size: cover;
+  background-position: 60% 70%;
+  height: 100%;
+  width: 34%;
+}
+#overlay-1{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.504);
+  display: flex;
+  align-items: end;
+}
+.subtext-1{
+  /* background-color: red; */
+  font-size: 4em;
+  font-weight: 700;
+  text-transform: capitalize;
+  width: 70%;
+  margin-left: 2%;
+  margin-bottom: 8%;
+  color: rgba(255, 255, 255, 0.778);
+}
+#subpart-2{
+  background-color: skyblue;
+  background-image: url(https://static-cse.canva.com/blob/2198491/1600w-8CIQQEwJHW4.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  width: 34%;
+}
+#overlay-2{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.616);
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+.subtext-2{
+  /* background-color: red; */
+  font-size: 4em;
+  font-weight: 700;
+  text-transform: capitalize;
+  width: 50%;
+  /* margin-left: 2%; */
+  margin-bottom: 8%;
+  color: rgba(255, 255, 255, 0.807);
+  text-align: center;
+}
+#subpart-3{
+  /* background-color: rgb(235, 135, 135); */
+  background-image: url(https://img.theweek.in/content/dam/week/news/sports/images/2021/10/18/t20-world-cup-icc.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  width: 34%;
+  overflow: hidden;
+}
+#overlay-3{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.712);
+  display: flex;
+  align-items: end;
+  justify-content: end;
+}
+.subtext-3{
+  /* background-color: red; */
+  font-size: 4em;
+  font-weight: 700;
+  text-transform: capitalize;
+  width: 50%;
+  margin-right: 2%;
+  margin-bottom: 8%;
+  color: rgba(255, 255, 255, 0.782);
+  text-align: end;
+}
+
+#part-3 {
+  background-color: rgb(204, 255, 0);
+  height: 100%;
+  width: 100%;
+   display: flex;
+}
+#inner-part1{
+  /* background-color: blueviolet; */
+  background-image: url(https://fancode.com/skillup-uploads/prod-images/2024/08/Kerala-Cricket-League-T20_BG2.jpg);
+  background-position: 100% 50%;
+  background-size: cover;
+  height: 100%;
+  width: 34%;
+}
+#overlay-4{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.529);
+  display: flex;
+  align-items: end;
+  
+}
+.subtext-4{
+  /* background-color: red; */
+  font-size: 4em;
+  font-weight: 700;
+  text-transform: capitalize;
+  width: 70%;
+  margin-left: 3.5%;
+  margin-bottom: 8%;
+  color: rgba(255, 255, 255, 0.764);
+  /* text-align: end; */
+}
+#inner-part2{
+  /* background-color: rgb(226, 137, 43); */
+  background-image: url(https://sportreport.in/wp-content/uploads/2023/03/cric-analysis-1024x507.jpg);
+  background-position: 55% 50%;
+  height: 100%;
+  width: 34%;
+}
+#overlay-5{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.652);
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+#text-div-5{
+  width: 60%;
+}
+.subtext-5{
+  /* background-color: red; */
+  color: rgba(255, 255, 255, 0.785);
+  font-size: 4em;
+  font-weight: 700;
+  margin-bottom: 8%;
+  text-align: center;
+  text-transform: capitalize;
+}
+#inner-part3{
+  background-color: rgb(86, 226, 43);
+  height: 100%;
+  width: 34%;
+}
+#overlay-6{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.529);
+  display: flex;
+  align-items: end;
+  justify-content: end;
+}
+#text-div-6{
+  width: 50%;
+}
+.subtext-6{
+  /* background-color: red; */
+  font-size: 4em;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin-bottom: 8%;
+  color: rgba(255, 255, 255, 0.786);
+  text-align: end;
+}
